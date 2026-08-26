@@ -8,7 +8,7 @@
 <img src="https://img.shields.io/badge/ENSINO%20MÉDIO-0A66C2?style=for-the-badge" />
 <img src="https://img.shields.io/badge/JOVEM%20APRENDIZ-2EA44F?style=for-the-badge" />
 
-### Programação • Robótica • Automação
+#
 
 Tenho **15 anos** e sou estudante do Ensino Médio do Centro Tecnológico Frederico Jorge Logemann, apaixonado por tecnologia e desenvolvimento de soluções. Desde cedo venho desenvolvendo projetos pessoais e educacionais nas áreas de programação, robótica e automação, buscando constantemente novos desafios e oportunidades de aprendizado.
 
@@ -18,10 +18,10 @@ Atualmente procuro uma oportunidade como **Jovem Aprendiz** ou **Estagiário**, 
 
 ## Sobre
 
-- 🎓 Ensino Médio em andamento
-- 🤖 Ex-integrante da equipe **Gods of Innovation (FIRST LEGO League)**
-- ⚙️ Experiência em projetos com Arduino, Raspberry Pi, CNC e automação
-- 🌐 Inglês intermediário (B1)
+- Ensino Médio em andamento
+- Ex-integrante da equipe **Gods of Innovation (FIRST LEGO League)**
+- Experiência em projetos com Arduino, Raspberry Pi, CNC e automação
+- Inglês intermediário (B1)
 
 ---
 
@@ -30,7 +30,7 @@ Atualmente procuro uma oportunidade como **Jovem Aprendiz** ou **Estagiário**, 
 ### Linguagens
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,lua" />
 </p>
 
 ### Frameworks
@@ -42,7 +42,7 @@ Atualmente procuro uma oportunidade como **Jovem Aprendiz** ou **Estagiário**, 
 ### Ferramentas
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,raspberrypi,docker" />
+<img src="https://skillicons.dev/icons?i=git,vscode,linux,raspberrypi,cloudflare,mysql,arduino" />
 </p>
 
 ---
@@ -67,9 +67,15 @@ Projeto desenvolvido para a **Escola Aberta CFJL**, utilizando Arduino, CNC e te
 
 ---
 
-### Home Assistant
+### Home LAB
 
-Implantação e configuração do Home Assistant em Raspberry Pi e TV Box utilizando Docker para automação residencial.
+Implantação e configuração de um **Home LAB pessoal**, com infraestrutura para gerenciamento e monitoramento da rede, bloqueio de anúncios, hospedagem de serviços próprios, execução do **Home Assistant OS em máquina virtual**, monitoramento das máquinas em tempo real e registro histórico dos dados para análise e acompanhamento do ambiente.
+
+<p>
+<a href="https://github.com/Nottyzada/home-lab">
+<img src="https://img.shields.io/badge/Acessar%20Repositório-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
 
 ---
 
