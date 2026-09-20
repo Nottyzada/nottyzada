@@ -85,6 +85,21 @@ Aplicação para criação e execução de macros, inspirada em dispositivos do 
 
 ---
 
+### Forms Unlocker Invisible
+
+Userscript para desbloquear o Google Forms, permitindo trocar de página sem notificar o proprietário do formulário e usar o Google Lens. Compatível com Tampermonkey e Violentmonkey.
+
+<p>
+<a href="https://github.com/Nottyzada/forms-unlocker-invisible">
+<img src="https://img.shields.io/badge/Acessar%20Repositório-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://github.com/Nottyzada/forms-unlocker-invisible/releases/latest">
+<img src="https://img.shields.io/badge/Ver%20Release-6A5ACD?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+---
+
 ## Certificados
 
 ### FIRST LEGO League — 2026
