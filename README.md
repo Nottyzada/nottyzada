@@ -93,9 +93,6 @@ Userscript para desbloquear o Google Forms, permitindo trocar de página sem not
 <a href="https://github.com/Nottyzada/forms-unlocker-invisible">
 <img src="https://img.shields.io/badge/Acessar%20Repositório-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://github.com/Nottyzada/forms-unlocker-invisible/releases/latest">
-<img src="https://img.shields.io/badge/Ver%20Release-6A5ACD?style=for-the-badge&logo=github&logoColor=white" />
-</a>
 </p>
 
 ---
