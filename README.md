@@ -4,13 +4,13 @@
   <img src="./images/banner.gif" alt="Banner" width="100%">
 </p>
 
-<img src="https://img.shields.io/badge/15%20ANOS-6A5ACD?style=for-the-badge" />
+<img src="https://img.shields.io/badge/16%20ANOS-6A5ACD?style=for-the-badge" />
 <img src="https://img.shields.io/badge/ENSINO%20MÉDIO-0A66C2?style=for-the-badge" />
 <img src="https://img.shields.io/badge/JOVEM%20APRENDIZ-2EA44F?style=for-the-badge" />
 
 #
 
-Tenho **15 anos** e sou estudante do Ensino Médio do Centro Tecnológico Frederico Jorge Logemann, apaixonado por tecnologia e desenvolvimento de soluções. Desde cedo venho desenvolvendo projetos pessoais e educacionais nas áreas de programação, robótica e automação, buscando constantemente novos desafios e oportunidades de aprendizado.
+Tenho **16 anos** e sou estudante do 2º ano do Ensino Médio do Centro Tecnológico Frederico Jorge Logemann, apaixonado por tecnologia e desenvolvimento de soluções. Desde cedo venho desenvolvendo projetos pessoais e educacionais nas áreas de programação, robótica e automação, buscando constantemente novos desafios e oportunidades de aprendizado.
 
 Atualmente procuro uma oportunidade como **Jovem Aprendiz** ou **Estagiário**, onde possa contribuir com dedicação, aprender com profissionais experientes e evoluir tecnicamente.
 
@@ -18,7 +18,7 @@ Atualmente procuro uma oportunidade como **Jovem Aprendiz** ou **Estagiário**, 
 
 ## Sobre
 
-- Ensino Médio em andamento
+- 2º ano do Ensino Médio em andamento
 - Ex-integrante da equipe **Gods of Innovation (FIRST LEGO League)**
 - Experiência em projetos com Arduino, Raspberry Pi, CNC e automação
 - Inglês intermediário (B1)
